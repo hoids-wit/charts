@@ -4,5 +4,5 @@ description: Installs a suite of custom applications
 version: 0.0.1
 dependencies:
 - name: common
-  version: 1.2.7
+  version: 1.2.8-preview01
   repository: file://../common
