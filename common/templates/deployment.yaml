@@ -112,6 +112,15 @@ spec:
 
           {{- if .securityContext }}
           securityContext:
+          {{- if .securityContext.runAsUser }}
+            runAsUser: {{ .securityContext.runAsUser }}
+          {{- end }}
+          {{- if .securityContext.runAsGroup }}
+            runAsGroup: {{ .securityContext.runAsGroup }}
+          {{- end }}
+          {{- if .securityContext.runAsNonRoot }}
+            runAsNonRoot: {{ .securityContext.runAsNonRoot }}
+          {{- end }}
           {{- if .securityContext.capabilities }}
             capabilities:
               add:
@@ -191,6 +200,15 @@ spec:
            
           {{- if .securityContext }}
           securityContext:
+          {{- if .securityContext.runAsUser }}
+            runAsUser: {{ .securityContext.runAsUser }}
+          {{- end }}
+          {{- if .securityContext.runAsGroup }}
+            runAsGroup: {{ .securityContext.runAsGroup }}
+          {{- end }}
+          {{- if .securityContext.runAsNonRoot }}
+            runAsNonRoot: {{ .securityContext.runAsNonRoot }}
+          {{- end }}
           {{- if .securityContext.capabilities }}
             capabilities:
               add:
