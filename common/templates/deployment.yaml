@@ -15,6 +15,10 @@ spec:
     metadata:
       labels:
         app: {{ .name }}-app
+      {{- if .podAnnotations }}
+      annotations:
+      {{- toYaml .podAnnotations | nindent 8 }}
+      {{- end }}
     spec:
       {{- if or (.volumes) (.secretVolumes) }}
       volumes: 
